@@ -1,0 +1,12 @@
+{
+  "status": "dimension_mismatch",
+  "reference_size": [
+    400,
+    300
+  ],
+  "implementation_size": [
+    320,
+    240
+  ],
+  "error": "Pixel metrics withheld: recapture at matching dimensions, or pass --resize-to-reference and treat metrics as resampled."
+}

@@ -1,0 +1,143 @@
+{
+  "status": "ok",
+  "reference_size": [
+    400,
+    300
+  ],
+  "implementation_size": [
+    400,
+    300
+  ],
+  "region_abs_xywh": [
+    0,
+    0,
+    200,
+    120
+  ],
+  "threshold_normalized": 0.1,
+  "threshold_byte": 26,
+  "resampled_to_reference": false,
+  "metrics": {
+    "mean_abs_error_normalized": 0.085,
+    "significant_pixels": 2040,
+    "significant_pixel_pct": 8.5,
+    "significant_bbox_abs_xyxy": [
+      50,
+      50,
+      171,
+      101
+    ]
+  },
+  "top_hotspots": [
+    {
+      "cell": [
+        2,
+        3
+      ],
+      "abs_rect": [
+        50,
+        60,
+        75,
+        80
+      ],
+      "mean_abs_error": 0.8
+    },
+    {
+      "cell": [
+        6,
+        3
+      ],
+      "abs_rect": [
+        150,
+        60,
+        175,
+        80
+      ],
+      "mean_abs_error": 0.8
+    },
+    {
+      "cell": [
+        2,
+        4
+      ],
+      "abs_rect": [
+        50,
+        80,
+        75,
+        100
+      ],
+      "mean_abs_error": 0.8
+    },
+    {
+      "cell": [
+        6,
+        4
+      ],
+      "abs_rect": [
+        150,
+        80,
+        175,
+        100
+      ],
+      "mean_abs_error": 0.8
+    },
+    {
+      "cell": [
+        2,
+        2
+      ],
+      "abs_rect": [
+        50,
+        40,
+        75,
+        60
+      ],
+      "mean_abs_error": 0.4
+    },
+    {
+      "cell": [
+        6,
+        2
+      ],
+      "abs_rect": [
+        150,
+        40,
+        175,
+        60
+      ],
+      "mean_abs_error": 0.4
+    },
+    {
+      "cell": [
+        2,
+        5
+      ],
+      "abs_rect": [
+        50,
+        100,
+        75,
+        120
+      ],
+      "mean_abs_error": 0.04
+    },
+    {
+      "cell": [
+        6,
+        5
+      ],
+      "abs_rect": [
+        150,
+        100,
+        175,
+        120
+      ],
+      "mean_abs_error": 0.04
+    }
+  ],
+  "limitations": [
+    "Metrics locate differences; they do not assess aesthetic fidelity or approve sections.",
+    "Rendering, fonts, zoom and capture settings change results; compare like with like.",
+    "This is a mean-absolute-error heuristic, not pixelmatch/SSIM and not a quality score."
+  ],
+  "pillow_version": "13.0.0"
+}

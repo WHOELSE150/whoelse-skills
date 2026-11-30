@@ -1,0 +1,31 @@
+{
+  "status": "ok",
+  "image": "C:\\Users\\user\\.agents\\skills\\ui-review\\tests\\fixtures\\generated\\ref.png",
+  "region": null,
+  "size": [
+    400,
+    300
+  ],
+  "colors": [
+    {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "share_pct": 95.707
+    },
+    {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "share_pct": 4.293
+    }
+  ],
+  "note": "Quantized cluster candidates; verify against sampled pixels and computed styles before using as tokens.",
+  "pillow_version": "13.0.0"
+}

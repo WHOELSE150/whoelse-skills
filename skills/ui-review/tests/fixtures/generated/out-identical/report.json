@@ -1,0 +1,138 @@
+{
+  "status": "ok",
+  "reference_size": [
+    400,
+    300
+  ],
+  "implementation_size": [
+    400,
+    300
+  ],
+  "region_abs_xywh": [
+    0,
+    0,
+    400,
+    300
+  ],
+  "threshold_normalized": 0.1,
+  "threshold_byte": 26,
+  "resampled_to_reference": false,
+  "metrics": {
+    "mean_abs_error_normalized": 0.0,
+    "significant_pixels": 0,
+    "significant_pixel_pct": 0.0,
+    "significant_bbox_abs_xyxy": null
+  },
+  "top_hotspots": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "abs_rect": [
+        0,
+        0,
+        50,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "abs_rect": [
+        50,
+        0,
+        100,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        2,
+        0
+      ],
+      "abs_rect": [
+        100,
+        0,
+        150,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        3,
+        0
+      ],
+      "abs_rect": [
+        150,
+        0,
+        200,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        4,
+        0
+      ],
+      "abs_rect": [
+        200,
+        0,
+        250,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        5,
+        0
+      ],
+      "abs_rect": [
+        250,
+        0,
+        300,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        6,
+        0
+      ],
+      "abs_rect": [
+        300,
+        0,
+        350,
+        50
+      ],
+      "mean_abs_error": 0.0
+    },
+    {
+      "cell": [
+        7,
+        0
+      ],
+      "abs_rect": [
+        350,
+        0,
+        400,
+        50
+      ],
+      "mean_abs_error": 0.0
+    }
+  ],
+  "limitations": [
+    "Metrics locate differences; they do not assess aesthetic fidelity or approve sections.",
+    "Rendering, fonts, zoom and capture settings change results; compare like with like.",
+    "This is a mean-absolute-error heuristic, not pixelmatch/SSIM and not a quality score."
+  ],
+  "pillow_version": "13.0.0"
+}

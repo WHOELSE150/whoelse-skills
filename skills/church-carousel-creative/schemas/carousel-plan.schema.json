@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "carousel-plan.schema.json",
+  "title": "Carousel Creative Plan",
+  "type": "object",
+  "required": ["topic", "objective", "audience", "core_message", "hook", "art_direction", "slides"],
+  "properties": {
+    "topic": {"type": "string"},
+    "objective": {"type": "string"},
+    "audience": {"type": "string"},
+    "core_message": {"type": "string"},
+    "hook": {"type": "string"},
+    "research_notes": {"type": "array", "items": {"type": "string"}},
+    "sources": {"type": "array", "items": {"type": "string", "format": "uri"}},
+    "art_direction": {
+      "type": "object",
+      "required": ["concept", "palette", "typography", "visual_language"],
+      "properties": {
+        "concept": {"type": "string"},
+        "palette": {"type": "array", "items": {"type": "string"}},
+        "typography": {"type": "string"},
+        "visual_language": {"type": "string"},
+        "layout_rhythm": {"type": "string"},
+        "brand_notes": {"type": "string"}
+      }
+    },
+    "slides": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["number", "role", "headline", "copy", "story_purpose", "visual_concept", "image_prompt"],
+        "properties": {
+          "number": {"type": "integer", "minimum": 1},
+          "role": {"type": "string"},
+          "headline": {"type": "string"},
+          "copy": {"type": "string"},
+          "scripture_or_source": {"type": "string"},
+          "story_purpose": {"type": "string"},
+          "visual_concept": {"type": "string"},
+          "composition": {"type": "string"},
+          "image_prompt": {"type": "string"},
+          "image_model": {"type": "string"},
+          "design_layout": {"type": "string"},
+          "transition": {"type": "string"}
+        }
+      }
+    },
+    "cta": {"type": "string"},
+    "approval_items": {"type": "array", "items": {"type": "string"}},
+    "export": {
+      "type": "object",
+      "properties": {
+        "width": {"type": "integer"},
+        "height": {"type": "integer"},
+        "format": {"type": "string"},
+        "separate_files": {"type": "boolean"}
+      }
+    }
+  }
+}
