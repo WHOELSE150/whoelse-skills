@@ -157,6 +157,12 @@ Review this diff for quality and regressions.
 |:------|:--------|
 | [`caveman`](./skills/caveman/) | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman",… |
 
+## Getting the best out of it
+
+Want the real workflows, "when to use what", and prompt patterns?
+
+→ **[Read the usage guide](./docs/getting-the-best-out-of-skills.md)**
+
 ## Repository layout
 
 ```text
