@@ -1,15 +1,16 @@
 # Skills inventory
 
-This document tracks the skills in `whoelse-skills`, their sources, and install notes.
+Source and provenance notes for `whoelse-skills`.
 
 Last updated: 2026-11-30
 
-## Install
+## Install (cross-platform)
 
 ```bash
-npx skills add WHOELSE150/whoelse-skills -g -a opencode
-npx skills list -g -a opencode
+git clone https://github.com/WHOELSE150/whoelse-skills.git
 ```
+
+Copy `skills/*` into your agent's skills directory.
 
 ## Skills by source
 
@@ -37,7 +38,7 @@ npx skills list -g -a opencode
 - `writing-skills`
 
 ### `cloudflare/security-audit-skill`
-- `security-audit` (skill ID in repo: `security-audit`)
+- `security-audit`
 
 ### `getsentry/skills`
 - `code-simplifier`
@@ -53,8 +54,8 @@ npx skills list -g -a opencode
 - `supabase-auth`
 
 ### Local / custom packages
-- `create-me-skill` — created from local ZIP package
-- `church-carousel-creative` — created from local ZIP package
+- `create-me-skill`
+- `church-carousel-creative`
 
 ### Pre-existing / source unknown
 - `design-taste-frontend`
@@ -62,6 +63,5 @@ npx skills list -g -a opencode
 
 ## Notes
 
-- `superpowers@claude-plugins-official` was not a valid `skills add` package; skills were installed from `obra/superpowers`.
-- The Cloudflare repo skill ID is `security-audit`, not `security-audit-skill`.
-- Some skills may have upstream licenses/terms; review source repos before commercial redistribution.
+- Skills are plain file packages (`SKILL.md` + optional supporting files).
+- Review upstream source repos for their original licenses/terms before commercial redistribution.

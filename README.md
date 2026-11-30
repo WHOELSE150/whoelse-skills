@@ -1,148 +1,213 @@
+<div align="center">
+
 # whoelse-skills
 
-> A curated, production-ready skill pack for OpenCode agents.
+**A curated collection of portable Agent Skills for real development work.**
 
-[![Skills](https://img.shields.io/badge/skills-27-0A7EA4?style=flat-square)](#skill-catalog)
-[![OpenCode](https://img.shields.io/badge/built%20for-OpenCode-111111?style=flat-square)](https://opencode.ai)
-[![License: MIT](https://img.shields.io/badge/license-MIT-2E7D32?style=flat-square)](./LICENSE)
+[![Skills](https://img.shields.io/badge/skills-27-0b7285?style=for-the-badge)](#skill-catalog)
+[![Categories](https://img.shields.io/badge/categories-8-343a40?style=for-the-badge)](#skill-catalog)
+[![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-1f6feb?style=for-the-badge)](#install)
+[![License](https://img.shields.io/badge/license-MIT-2da44e?style=for-the-badge)](./LICENSE)
 
-`whoelse-skills` is a personal-but-public collection of reusable Agent Skills for real development work: planning, implementation, debugging, review, security, frontend design, browser automation, and skill authoring.
+<br/>
 
-## Why this repo
+*Planning • Building • Debugging • Review • Security • Design • Automation*
 
-- **Curated, not cluttered** — skills are organized by workflow, not dumped in one pile.
-- **Ready to install** — drop them into your OpenCode/agent skills directory or install via the skills CLI.
-- **Source-traceable** — inventory and provenance live in [`docs/inventory.md`](./docs/inventory.md).
-- **Built for real work** — covers the full loop from idea to verified, reviewed, shipped code.
+</div>
 
-## Quick install
+---
 
-### Install with the Skills CLI
+## What is this?
+
+`whoelse-skills` is a clean, ready-to-use library of **Agent Skills** — folders containing `SKILL.md` instructions that AI coding agents can load when a task matches.
+
+No lock-in. No platform drama. If your agent can read skill files, you can use this repo.
+
+## Install
+
+### 1) Clone the repo
 
 ```bash
-npx skills add WHOELSE150/whoelse-skills -g -a opencode
+git clone https://github.com/WHOELSE150/whoelse-skills.git
+cd whoelse-skills
 ```
 
-After install, verify:
+### 2) Copy skills to your agent's skills directory
+
+Pick the path your agent uses. Copy the contents of `skills/` there.
+
+#### Linux / macOS
 
 ```bash
-npx skills list -g -a opencode
+# Generic agent skills directory
+mkdir -p ~/.agents/skills
+cp -R skills/* ~/.agents/skills/
 ```
 
-### Manual install
+#### Windows (PowerShell)
 
-Copy the folders inside [`skills/`](./skills/) into your global skills directory:
+```powershell
+# Generic agent skills directory
+$dest = Join-Path $HOME ".agents\skills"
+New-Item -ItemType Directory -Force -Path $dest | Out-Null
+Copy-Item ".\skills\*" $dest -Recurse -Force
+```
+
+> **Tip:** Some tools use different folders (for example `~/.claude/skills`, `~/.codex/skills`, or project-local skill folders). Copy `skills/*` into whichever skill directory your tool reads.
+
+## Quick start
+
+After installing, ask your agent to use a skill by name or let it auto-pick based on the task.
 
 ```text
-C:\Users\<you>\.agents\skills\
+Use the brainstorming skill before we build this feature.
+Run a security audit on this API.
+Review this diff for quality and regressions.
 ```
 
 ## Skill catalog
 
-**27 skills** across **8 categories**.
+| At a glance | |
+|---|---|
+| **Total skills** | 27 |
+| **Categories** | 8 |
+| **Format** | `SKILL.md` + optional references/scripts/assets |
+| **Works on** | Windows, macOS, Linux |
 
 ### Workflow & Planning
 
-| Skill | What it does |
-|---|---|
-| [`brainstorming`](./skills/brainstorming/) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning… |
-| [`writing-plans`](./skills/writing-plans/) | Use when you have a spec or requirements for a multi-step task, before touching code --- # Writing Plans ## Overview Write implementation p… |
-| [`executing-plans`](./skills/executing-plans/) | Use when executing an implementation plan in the current session as the implementer yourself â€” your human partner chose inline execution,… |
-| [`verification-before-completion`](./skills/verification-before-completion/) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and… |
+*Shape ideas into clear, executable work.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`brainstorming`](./skills/brainstorming/) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or… |
+| [`writing-plans`](./skills/writing-plans/) | Use when you have a spec or requirements for a multi-step task, before touching code --- # Writing Plans ## Overview Write implem… |
+| [`executing-plans`](./skills/executing-plans/) | Use when executing an implementation plan in the current session as the implementer yourself â€” your human partner chose inline… |
+| [`verification-before-completion`](./skills/verification-before-completion/) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification co… |
 | [`grill-me`](./skills/grill-me/) | A relentless interview to sharpen a plan or design. |
 
 ### Development & Debugging
 
-| Skill | What it does |
-|---|---|
-| [`test-driven-development`](./skills/test-driven-development/) | Use when implementing any feature or bugfix, before writing implementation code --- # Test-Driven Development (TDD) ## Overview Write the t… |
-| [`systematic-debugging`](./skills/systematic-debugging/) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes --- # Systematic Debugging ## Overview **Core p… |
-| [`code-simplifier`](./skills/code-simplifier/) | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when asked to "simplify c… |
-| [`dispatching-parallel-agents`](./skills/dispatching-parallel-agents/) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies --- # Dispatching Parallel Agent… |
-| [`subagent-driven-development`](./skills/subagent-driven-development/) | Use when executing implementation plans with independent tasks in the current session --- # Subagent-Driven Development Execute plan by dis… |
-| [`using-git-worktrees`](./skills/using-git-worktrees/) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated w… |
-| [`finishing-a-development-branch`](./skills/finishing-a-development-branch/) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work --- # Finishing a Development Branch… |
+*Build fast, debug deep, ship clean.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`test-driven-development`](./skills/test-driven-development/) | Use when implementing any feature or bugfix, before writing implementation code --- # Test-Driven Development (TDD) ## Overview W… |
+| [`systematic-debugging`](./skills/systematic-debugging/) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes --- # Systematic Debugging ## Overvie… |
+| [`code-simplifier`](./skills/code-simplifier/) | Simplifies and refines code for clarity, consistency, and maintainability while preserving all functionality. Use when asked to "… |
+| [`dispatching-parallel-agents`](./skills/dispatching-parallel-agents/) | Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies --- # Dispatching Para… |
+| [`subagent-driven-development`](./skills/subagent-driven-development/) | Use when executing implementation plans with independent tasks in the current session --- # Subagent-Driven Development Execute p… |
+| [`using-git-worktrees`](./skills/using-git-worktrees/) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an… |
+| [`finishing-a-development-branch`](./skills/finishing-a-development-branch/) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work --- # Finishing a Developme… |
 
 ### Code Review & Security
 
-| Skill | What it does |
-|---|---|
-| [`code-review-and-quality`](./skills/code-review-and-quality/) | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use… |
-| [`requesting-code-review`](./skills/requesting-code-review/) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements --- # Requesting Code Review Di… |
-| [`receiving-code-review`](./skills/receiving-code-review/) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable… |
-| [`security-audit`](./skills/security-audit/) | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, fo… |
-| [`security-and-hardening`](./skills/security-and-hardening/) | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, dat… |
+*Catch issues before they reach production.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`code-review-and-quality`](./skills/code-review-and-quality/) | Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a… |
+| [`requesting-code-review`](./skills/requesting-code-review/) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements --- # Requesting Code… |
+| [`receiving-code-review`](./skills/receiving-code-review/) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically que… |
+| [`security-audit`](./skills/security-audit/) | Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security que… |
+| [`security-and-hardening`](./skills/security-and-hardening/) | Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentic… |
 
 ### Design & Frontend
 
-| Skill | What it does |
-|---|---|
-| [`design-taste-frontend`](./skills/design-taste-frontend/) | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a vo… |
-| [`ui-review`](./skills/ui-review/) | Rigorous reference-based UI reconstruction and visual QA. Use when a user supplies a UI screenshot, image, or design and asks an agent to r… |
-| [`church-carousel-creative`](./skills/church-carousel-creative/) | Turns short or poorly written requests into researched, original, visually compelling Instagram carousel campaigns. Covers creative strateg… |
+*From rough idea to polished interface.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`design-taste-frontend`](./skills/design-taste-frontend/) | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain co… |
+| [`ui-review`](./skills/ui-review/) | Rigorous reference-based UI reconstruction and visual QA. Use when a user supplies a UI screenshot, image, or design and asks an… |
+| [`church-carousel-creative`](./skills/church-carousel-creative/) | Turns short or poorly written requests into researched, original, visually compelling Instagram carousel campaigns. Covers creati… |
 
 ### Browser & Automation
 
-| Skill | What it does |
-|---|---|
-| [`agent-browser`](./skills/agent-browser/) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clickin… |
+*Drive real browsers and web workflows.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`agent-browser`](./skills/agent-browser/) | Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling form… |
 
 ### Platform & Data
 
-| Skill | What it does |
-|---|---|
-| [`supabase-auth`](./skills/supabase-auth/) | This skill should be used when configuring Supabase authentication, setting up auth providers, managing users, working with JWTs, or implem… |
+*Integrate and secure backend platforms.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`supabase-auth`](./skills/supabase-auth/) | This skill should be used when configuring Supabase authentication, setting up auth providers, managing users, working with JWTs,… |
 
 ### Skill Authoring & Meta
 
-| Skill | What it does |
-|---|---|
-| [`create-me-skill`](./skills/create-me-skill/) | Research, design, build, test, update and package reusable Agent Skills. Use when a user says â€œcreate me a skillâ€, asks to make, engine… |
-| [`writing-skills`](./skills/writing-skills/) | Use when creating new skills, editing existing skills, or verifying skills work before deployment --- # Writing Skills ## Overview **Writin… |
-| [`using-superpowers`](./skills/using-superpowers/) | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clari… |
-| [`diagnosing-superpowers`](./skills/diagnosing-superpowers/) | Use when a superpowers session went wrong and your human partner wants to know why â€” repeated work, ignored plans, stumbles, poor results… |
+*Build, improve, and debug skills themselves.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`create-me-skill`](./skills/create-me-skill/) | Research, design, build, test, update and package reusable Agent Skills. Use when a user says â€œcreate me a skillâ€, asks to ma… |
+| [`writing-skills`](./skills/writing-skills/) | Use when creating new skills, editing existing skills, or verifying skills work before deployment --- # Writing Skills ## Overvie… |
+| [`using-superpowers`](./skills/using-superpowers/) | Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response inclu… |
+| [`diagnosing-superpowers`](./skills/diagnosing-superpowers/) | Use when a superpowers session went wrong and your human partner wants to know why â€” repeated work, ignored plans, stumbles, po… |
 
 ### Communication & Style
 
-| Skill | What it does |
-|---|---|
-| [`caveman`](./skills/caveman/) | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman", "be brief"… |
+*Change how the agent communicates.*
 
-## Repository structure
+| Skill | Purpose |
+|:------|:--------|
+| [`caveman`](./skills/caveman/) | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman",… |
+
+## Repository layout
 
 ```text
 whoelse-skills/
-├── docs/
-│   └── inventory.md          # Source/provenance notes
-├── skills/
+├── skills/                 # All installable skills
 │   ├── agent-browser/
 │   ├── brainstorming/
-│   └── ...                   # One folder per skill
+│   ├── systematic-debugging/
+│   └── ...
+├── docs/
+│   └── inventory.md        # Source and provenance notes
 ├── .gitignore
 ├── LICENSE
 └── README.md
 ```
 
-## How to use
+## Compatibility
 
-Once installed, OpenCode/agent runtimes can load a skill when a task matches its description. You can also invoke skills explicitly depending on your client.
+These skills are plain files — no compiled binaries, no vendor lock-in.
 
-Typical flow:
+| Environment | Install method |
+|---|---|
+| **Windows** | Copy `skills/*` to your agent skills folder with PowerShell |
+| **macOS** | Copy `skills/*` with `cp -R` |
+| **Linux** | Copy `skills/*` with `cp -R` |
+| **Any agent with skill support** | Point it at the `skills/` directory or copy skills in |
 
-1. **Plan** — `brainstorming` → `writing-plans`
-2. **Build** — `executing-plans` / `test-driven-development`
-3. **Debug** — `systematic-debugging`
-4. **Review** — `code-review-and-quality` / `security-audit`
-5. **Ship** — `verification-before-completion` / `finishing-a-development-branch`
+## Quality bar
 
-## Inventory & provenance
+Every skill in this repo is meant to be:
 
-See [`docs/inventory.md`](./docs/inventory.md) for where skills came from, install notes, and environment details.
+- **Focused** — one job, clear trigger
+- **Reusable** — useful across projects
+- **Readable** — humans can inspect and edit it
+- **Portable** — works across environments
+
+## Provenance
+
+Sources and notes are documented in [`docs/inventory.md`](./docs/inventory.md). Some skills originated from upstream/open skill packs and were curated into this collection.
 
 ## Contributing
 
-Got an improvement to a skill? Open an issue or PR. Keep skills focused, well-documented, and easy to reuse.
+Improvements welcome.
+
+1. Fork the repo
+2. Create a branch
+3. Improve a skill or add a new one
+4. Open a PR with a clear description
+
+Keep skills sharp: clear name, clear description, clear workflow.
 
 ## License
 
-MIT — see [LICENSE](./LICENSE). Individual skills may originate from upstream sources noted in the inventory.
+[MIT](./LICENSE) — unless a specific skill folder notes otherwise.
