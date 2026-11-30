@@ -13,6 +13,8 @@
 
 *Planning • Building • Debugging • Review • Security • Design • Automation*
 
+![whoelse-skills](assets/hero.svg)
+
 </div>
 
 ---
