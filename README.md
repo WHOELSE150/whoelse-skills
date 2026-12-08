@@ -4,8 +4,8 @@
 
 **A curated collection of portable Agent Skills for real development work.**
 
-[![Skills](https://img.shields.io/badge/skills-27-0b7285?style=for-the-badge)](#skill-catalog)
-[![Categories](https://img.shields.io/badge/categories-8-343a40?style=for-the-badge)](#skill-catalog)
+[![Skills](https://img.shields.io/badge/skills-31-0b7285?style=for-the-badge)](#skill-catalog)
+[![Categories](https://img.shields.io/badge/categories-9-343a40?style=for-the-badge)](#skill-catalog)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-1f6feb?style=for-the-badge)](#install)
 [![License](https://img.shields.io/badge/license-MIT-2da44e?style=for-the-badge)](./LICENSE)
 
@@ -71,8 +71,8 @@ Review this diff for quality and regressions.
 
 | At a glance | |
 |---|---|
-| **Total skills** | 27 |
-| **Categories** | 8 |
+| **Total skills** | 31 |
+| **Categories** | 9 |
 | **Format** | `SKILL.md` + optional references/scripts/assets |
 | **Works on** | Windows, macOS, Linux |
 
@@ -82,11 +82,20 @@ Review this diff for quality and regressions.
 
 | Skill | Purpose |
 |:------|:--------|
+| [`focus-mode`](./skills/focus-mode/) | Sticky scope discipline. Questions get answers, not work. Execute only what was asked, then stop. No negotiation, scope creep, or unrequested edits. |
 | [`brainstorming`](./skills/brainstorming/) | You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or… |
 | [`writing-plans`](./skills/writing-plans/) | Use when you have a spec or requirements for a multi-step task, before touching code --- # Writing Plans ## Overview Write implem… |
 | [`executing-plans`](./skills/executing-plans/) | Use when executing an implementation plan in the current session as the implementer yourself â€” your human partner chose inline… |
 | [`verification-before-completion`](./skills/verification-before-completion/) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification co… |
 | [`grill-me`](./skills/grill-me/) | A relentless interview to sharpen a plan or design. |
+
+### Research & Investigation
+
+*Find truth, check sources, track uncertainty.*
+
+| Skill | Purpose |
+|:------|:--------|
+| [`deep-research-agent`](./skills/deep-research-agent/) | Discover available tools, research questions, cross-check sources, cite claims, and label uncertainty. No fabricated facts or citations. |
 
 ### Development & Debugging
 
@@ -122,6 +131,7 @@ Review this diff for quality and regressions.
 |:------|:--------|
 | [`design-taste-frontend`](./skills/design-taste-frontend/) | tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain co… |
 | [`ui-review`](./skills/ui-review/) | Rigorous reference-based UI reconstruction and visual QA. Use when a user supplies a UI screenshot, image, or design and asks an… |
+| [`reference-ui-reconstruction`](./skills/reference-ui-reconstruction/) | Recreate websites and UI from screenshots, URLs, archives, recordings, or designs. Editable Paper + runnable preview + fidelity checks. |
 | [`church-carousel-creative`](./skills/church-carousel-creative/) | Turns short or poorly written requests into researched, original, visually compelling Instagram carousel campaigns. Covers creati… |
 
 ### Browser & Automation
@@ -158,6 +168,7 @@ Review this diff for quality and regressions.
 | Skill | Purpose |
 |:------|:--------|
 | [`caveman`](./skills/caveman/) | Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, "caveman mode", "talk like caveman",… |
+| [`simple-easy`](./skills/simple-easy/) | Short, clear, natural, human-sounding answers in plain language. Answer first. No academic padding, stories, or filler. |
 
 ## Getting the best out of it
 

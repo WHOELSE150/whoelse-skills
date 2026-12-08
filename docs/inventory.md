@@ -2,7 +2,7 @@
 
 Source and provenance notes for `whoelse-skills`.
 
-Last updated: 2026-11-30
+Last updated: 2026-12-08
 
 ## Install (cross-platform)
 
@@ -56,10 +56,14 @@ Copy `skills/*` into your agent's skills directory.
 ### Local / custom packages
 - `create-me-skill`
 - `church-carousel-creative`
+- `focus-mode` — created in this session; no external source.
 
 ### Pre-existing / source unknown
 - `design-taste-frontend`
 - `ui-review`
+- `deep-research-agent` — discovered in local global skills; upstream source not recorded.
+- `reference-ui-reconstruction` — discovered in local global skills; upstream source not recorded.
+- `simple-easy` — discovered in local global skills; upstream source not recorded.
 
 ## Notes
 
